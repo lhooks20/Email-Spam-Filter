@@ -6,26 +6,24 @@ This project uses machine learning and natural language processing to classify e
 
 Directory Structure
 
+## Directory Structure
+
+```text
 Email Spam Filter/
-│
 ├── Data/
-│   │
 │   ├── dev/
 │   │   ├── ham/
 │   │   │   └── (Development ham email files)
-│   │   │
 │   │   └── spam/
 │   │       └── (Development spam email files)
 │   │
 │   └── train/
 │       ├── ham/
 │       │   └── (Training ham email files)
-│       │
 │       └── spam/
 │           └── (Training spam email files)
 │
 ├── Email Spam Filter.py
-│   └── Main Python script containing the email spam classification program.
-│
 └── README.md
-    └── Project documentation.
+```
+
